@@ -441,6 +441,8 @@ GLM-5.3-Flash — платный ($0.15/$0.50), бесплатная дверь 
 README генерится пайплайном из живых данных (править `src/README_template.md`, не README).
 `curl` с нашего хоста отдаёт 404 (блокировка), браузер/поиск видят. Упоминает страницу `/cheapest/`.
 
+**Upd 2026-12:** репозиторий удалён, 404 у всех. Живая альтернатива — [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) (15k звёзд).
+
 **[OpenRouter blog «Free LLM APIs Compared»](https://openrouter.ai/blog/tutorials/free-llm-apis-compared/)**
 (обновлён 2026-09-24) — 13 платформ. Уже устарел в двух местах: **GitHub Models** там живой
 (закрыт 2026-07-30), **Cerebras** подан как free-tier (сейчас trial с картой, 402 у нас).
